@@ -4,6 +4,13 @@ This is the Next.js frontend application for the Micro-ATS recruitment platform.
 
 ---
 
+## Deployed Links
+* **Frontend Dashboard**: [https://micro-ats-frontend-three.vercel.app/](https://micro-ats-frontend-three.vercel.app/)
+* **Backend API**: [https://micro-ats-backend.vercel.app/](https://micro-ats-backend.vercel.app/)
+* **Swagger API Documentation**: [https://micro-ats-backend.vercel.app/api-docs](https://micro-ats-backend.vercel.app/api-docs)
+
+---
+
 ## Technology Stack (Frontend)
 * **Core**: Next.js (App Router) & React
 * **Theme Styling**: Tailwind CSS (custom dark/light tokens)
